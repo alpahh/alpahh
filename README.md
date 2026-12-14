@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=Antoine&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%" alt="antoo" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&text=antoo&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%" alt="antoo" />
 
 <br/><br/>
 
